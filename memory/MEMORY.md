@@ -1,0 +1,3 @@
+- [three-tool-setup](three-tool-setup.md) — Karpathy Skills + claude-mem + best-practice 三件套于 2026-05-11 安装配置完成
+- [nonstandard-api-backend](nonstandard-api-backend.md) — Claude Code 使用 DeepSeek API 后端 (deepseek-v4-pro)，非标准 Anthropic API
+- [manual-plugin-workaround](manual-plugin-workaround.md) — GitHub 连接不稳定时，优先手动 clone + slash-command 安装插件

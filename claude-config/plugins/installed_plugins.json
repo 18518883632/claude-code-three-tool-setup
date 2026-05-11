@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "plugins": {
+    "andrej-karpathy-skills@karpathy-skills": [
+      {
+        "scope": "user",
+        "installPath": "/home/hw/.claude/plugins/cache/karpathy-skills/andrej-karpathy-skills/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-11T13:34:49.049Z",
+        "lastUpdated": "2026-05-11T13:34:49.049Z",
+        "gitCommitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      }
+    ],
+    "claude-mem@claude-mem": [
+      {
+        "scope": "user",
+        "installPath": "/home/hw/.claude/plugins/cache/claude-mem/claude-mem/13.1.0",
+        "version": "13.1.0",
+        "installedAt": "2026-05-11T14:06:37.223Z",
+        "lastUpdated": "2026-05-11T14:06:37.223Z",
+        "gitCommitSha": "79593c1c1ce38a6b27f13df1cb6a59f92a95ac82"
+      }
+    ]
+  }
+}

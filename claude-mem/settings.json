@@ -1,0 +1,9 @@
+{
+  "maxMemoriesPerSession": 80,
+  "injectMemoriesOnSessionStart": true,
+  "maxInjectedMemories": 50,
+  "summarizeOnStop": true,
+  "trackFileContext": true,
+  "vectorSearchResults": 10,
+  "privacyMode": false
+}

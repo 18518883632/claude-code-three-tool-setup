@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/hw/.claude/**)",
+      "Bash(claude --version)",
+      "Bash(claude plugin *)",
+      "Bash(git clone *)",
+      "Bash(CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS=300000 claude plugin *)",
+      "Bash(curl -sI https://github.com)"
+    ]
+  }
+}
