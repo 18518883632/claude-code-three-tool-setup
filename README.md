@@ -70,7 +70,7 @@ three-tool-setup/
 
 ```bash
 # 1. 克隆本仓库
-git clone <this-repo-url>
+git clone https://github.com/18518883632/claude-code-three-tool-setup.git
 cd three-tool-setup
 
 # 2. 复制项目 .claude/ 模板到目标项目
